@@ -1,0 +1,42 @@
+{
+  "101": {
+    "customer": "Amit",
+    "status": "Preparing"
+  },
+  "102": {
+    "customer": "Riya",
+    "status": "Delayed"
+  },
+  "103": {
+    "customer": "Suresh",
+    "status": "Delivered"
+  },
+  "104": {
+    "customer": "Neha",
+    "status": "Out for Delivery"
+  },
+  "105": {
+    "customer": "Rahul",
+    "status": "Preparing"
+  },
+  "106": {
+    "customer": "Ananya",
+    "status": "Delayed"
+  },
+  "107": {
+    "customer": "Karan",
+    "status": "Delivered"
+  },
+  "108": {
+    "customer": "Pooja",
+    "status": "Cancelled"
+  },
+  "109": {
+    "customer": "Vikram",
+    "status": "Out for Delivery"
+  },
+  "110": {
+    "customer": "Sneha",
+    "status": "Delayed"
+  }
+}
